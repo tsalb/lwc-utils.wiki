@@ -1,3 +1,9 @@
+In this library, the naming conventions are as follows:
+- `PascalCase` for Aura Components
+- `camelCase` for Lightning Web Components
+
+Below is a high level overview of the top level components in the repo:
+
 | Component Name                                                                                                                   | Description                                                                                                                                                                                                                                                                                                                                                                          | Component Type                                                              |
 | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------- |
 | `messageService`<br><br>[Example](#messageService)<br>[Code](./utils-core/main/default/lwc/messageService/messageService.js#L41) | Use one API to communicate **within** or **across** both Aura and LWC technologies.<br><br>Use this component instead of manually publishing / subscribing to `Lightning Message Service` (LMS).<br><br>Provides a psuedo-namespacing property called `boundary` which can separate subscribers by string, `recordId` etc.                                                           | LWC:<br>- Service                                                           |
