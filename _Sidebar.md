@@ -1,4 +1,7 @@
 - [Home](https://github.com/tsalb/lwc-utils/wiki/)
+- [Installation](https://github.com/tsalb/lwc-utils/wiki/Installation)
+- [Configuration and Getting Started](https://github.com/tsalb/lwc-utils/wiki/Configuration-and-Getting-Started)
+- [FAQ](https://github.com/tsalb/lwc-utils/wiki/FAQ)
 - [Component Library Overview](https://github.com/tsalb/lwc-utils/wiki/Component-Library-Overview)
   - [messageService](https://github.com/tsalb/lwc-utils/wiki/messageService)
   - [DialogService](https://github.com/tsalb/lwc-utils/wiki/DialogService)
@@ -9,5 +12,3 @@
     - [soqlDatatable - Features and Examples]()
   - [collectionDatatable](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable)
     - [collectionDatatable - Features and Examples]()
-- [Installation](https://github.com/tsalb/lwc-utils/wiki/Installation)
-- [Configuration and Getting Started](https://github.com/tsalb/lwc-utils/wiki/Configuration-and-Getting-Started)
