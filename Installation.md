@@ -1,0 +1,15 @@
+This repo uses two unlocked packages, one for `core` and one for `recipes`:
+
+## Core:
+
+Version [1.4.0](https://github.com/tsalb/lwc-utils/releases/tag/1.4.0) (`04t1Q000001QhyDQAS`)
+
+- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001QhyDQAS)
+
+- [Prod Install URL](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001QhyDQAS)
+
+## Recipes:
+
+If you're working with this library for the first time, I **strongly recommend** you install this in a sandbox **after** you install `core`. To protect you, this unlocked package is marked as `beta` so that it cannot be installed in production.
+
+- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001Qhy3QAC)
