@@ -4,7 +4,7 @@ Primarily used by `messageService` for message publishing, `MessageServiceHandle
 
 It is not recommended to use this component directly.
 
-# Specifications
+## Specification
 
 **Attributes**
 
