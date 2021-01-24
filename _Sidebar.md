@@ -1,5 +1,6 @@
+- [Home](https://github.com/tsalb/lwc-utils/wiki/)
 - [Component Library Overview](https://github.com/tsalb/lwc-utils/wiki/Component-Library-Overview)
-  - [messageService]()
+  - [messageService](https://github.com/tsalb/lwc-utils/wiki/MessageService)
   - [DialogService]()
   - [MessageServiceHandler]()
   - [FlowWrapper]()
