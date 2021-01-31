@@ -8,7 +8,7 @@ Reusable LWCs to 10x your solution building speed.
 
 This repo showcases the best defaults for creating rich, interactive, data-dense UIs using the following centerpieces:
 
-lightning-datatable from LWC.
-lightning:overlayLibrary from Aura.
-lightning:flow from Aura.
-Lightning Message Service to stitch it all-together.
+  - `lightning-datatable` from LWC.
+  - `lightning:overlayLibrary` from Aura.
+  - `lightning:flow` from Aura.
+  - `messageService` which abstracts [Lightning Message Service](https://developer.salesforce.com/docs/component-library/bundle/lightning-message-service) to stitch it all-together.
