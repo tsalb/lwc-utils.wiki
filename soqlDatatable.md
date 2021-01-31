@@ -1,6 +1,6 @@
-> IMPORTANT: Please read the Configuration and Limitations sections related to this LWC.
+> **Note**: Please read the [Configuration](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configuration) and [Limitations](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Limitations) pages as there are quite a few things to be aware of when using this component.
 > 
-> Additionally, `recipes` have plenty of correctly configured examples so you can learn the ins and outs of this LWC. 
+> Also, `recipes` have plenty of correctly configured examples so you can learn the ins and outs of this LWC. 
 
 Create a fully featured `lightning-datatable` with just a SOQL String.
 

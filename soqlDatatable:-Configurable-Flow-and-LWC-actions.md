@@ -1,4 +1,4 @@
-> **Note**: There is additional config needed to make Configurable actions work. Please see the [configuration](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configuration) section for this LWC.
+> **Note**: There is additional config needed for this feature. Please see the [configuration](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configuration) steps.
 
 Each `soqlDatatable` can be have one defined **Action Configuration** (`Datatable_Config__mdt`) to define both Table level (supporting multi / single select) and Row Level actions. This can be the same `Datatable_Config__mdt` as used in the **Lookup Configuration** section.
 
@@ -12,28 +12,15 @@ Both LWCs (inside a dialog) and Screen Flows can be launched from either action 
     <img src="images/soql-datatable-actions.png" width="480">
 </p>
 
-**Assign New Account - Flow Table Action**
+## Assign New Account - Flow Table Action
 
 The button is configured to the `SOQL_Datatable_Flow_Action_Update_Contacts_with_New_Account` Screen Flow.
-
-`soqlDatatable` sends the following `inputVariables` to Flows.
-
-All of the following **must** be implemented as variables if the Screen Flow backs an action, otherwise you will get an error.
-
-| Name             | Type      | Value                                                                    |
-| ---------------- | --------- | ------------------------------------------------------------------------ |
-| SelectedRows     | SObject[] | Choose the correct Object type in a Record Collection.                   |
-| FirstSelectedRow | SObject   | First Selected Row, choose the correct Object in a Record variable.      |
-| UniqueBoundary   | String    | For `dialogAutoCloser` to refresh the table that opened the Screen Flow. |
-| SourceRecordId   | String    | The recordId of the page that the `soqlDatatable` is placed on.          |
-
-When the flow is done, it auto-closes using `dialogAutoCloser`.
 
 ![soql-datatable-new-account-flow](images/soql-datatable-new-account-flow.png?raw=true)
 
 > **Note:** Due to how data is constructed in `soqlDatatable`, you cannot use the `SelectedRows` directly in a `Update Records`. Always assign values you specifically want to update to a new Record Variable that is **not** an output of `soqlDatatable`, which in this example is `ContactShell`/`ContactToUpdate`.
 
-**Check Opportunities - LWC Table Action**
+## Check Opportunities - LWC Table Action
 
 This button configured to open the `checkOpportunitiesExample` LWC.
 
@@ -86,11 +73,9 @@ connectedCallback() {
 ...
 ```
 
-**Remove Phone - Flow Row Action**
+## Remove Phone - Flow Row Action
 
 The button is configured to the `SOQL_Datatable_Flow_Row_Action_Remove_Contact_Phone` Screen Flow.
-
-This Screen Flow also auto-closes with `dialogAutoCloser`.
 
 ![soql-datatable-remove-contact-phone-flow](images/soql-datatable-remove-contact-phone-flow.png?raw=true)
 

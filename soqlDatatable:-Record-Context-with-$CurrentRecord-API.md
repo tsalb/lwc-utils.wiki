@@ -1,4 +1,4 @@
-> IMPORTANT: This feature is only available on Record Flexipages.
+> **Note**: This feature is only available on Record Page / Flexipage.
 
 `$CurrentRecord` and `$recordId` are special syntax that allows for merge-fields of current record data into the SOQL string. By using them, you can merge current record context as values in the `WHERE` clause as follows:
 
