@@ -2,6 +2,8 @@
 
 ### Core:
 
+> **Note**: Currently, `master` branch is at `1.4.1` but I haven't published the unlocked packages yet since my DevHub is still on Winter 21.
+
 Version [1.4.0](https://github.com/tsalb/lwc-utils/releases/tag/1.4.0) (`04t1Q000001QhyDQAS`)
 
 - [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001QhyDQAS)
