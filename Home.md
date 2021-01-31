@@ -1,5 +1,3 @@
-======= MIGRATING FROM README - WORK IN PROGRESS ========
-
 Reusable LWCs to 10x your solution building speed.
 
 - `messageService`: Lightning Message Service (LMS) simplified component messaging.
@@ -8,4 +6,9 @@ Reusable LWCs to 10x your solution building speed.
 - Design patterns leveraging both Aura and LWC to dynamically create dialogs (modals) for better UX.
 - Launch Screen Flows dynamically inside a dialog (modal) from anywhere.
 
-======= MIGRATING FROM README - WORK IN PROGRESS ========
+This repo showcases the best defaults for creating rich, interactive, data-dense UIs using the following centerpieces:
+
+lightning-datatable from LWC.
+lightning:overlayLibrary from Aura.
+lightning:flow from Aura.
+Lightning Message Service to stitch it all-together.

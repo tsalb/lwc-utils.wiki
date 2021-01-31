@@ -1,17 +1,9 @@
-## Configuring Flow/LWC Actions for SOQL Datatable
+## Configuring Actions for SOQL Datatable
 
-After installation, please review the following:
+See `soqlDatatable` [configuration](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configuration).
 
-- `Datatable_Config__mdt`
-- `Datatable_Lookup_Config__mdt`
-- `Datatable_Action_Config__mdt`
+## Opening Modals / Dialogs using the `messageService.dialogService()` API
 
-For `soqlDatatable` to successfully launch any configured Table / Row action (Flow and LWC) you must:
+Place `MessageServiceHandler` somewhere on each App / Record Page you want to open a Modal / Dialog. This also applies for any custom flow / lwc actions created by `soqlDatatable`.
 
-1) Map a `Datatable_Config__mdt` that has a `Type__c` field that contains the text `Actions`.
-2) Place `MessageServiceHandler` somewhere on the App / Record Flexipage or the Utility bar. This component launches dialogs/modals.
-
-For `soqlDatatable` inline editing of any Lookup data types, you must:
-
-3) Map a `Datatable_Config__mdt` that has a `Type__c` field that contains the text `Lookups`. `Actions; Lookups` is a valid configuration.
-4) Review the `Datatable_Lookup_Config.Default_Lookup_Config` and any necessary Object specific overrides.
+Alternatively, use the Utility bar to house a icon-less text-less, "hidden" component. `MessageServiceHandler` must be connected to the DOM since it implements Lightning Message Service for event communication, so it can't be used as a background component.
