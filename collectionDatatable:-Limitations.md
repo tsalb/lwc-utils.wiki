@@ -1,5 +1,9 @@
-1) Configurable Flow and LWC actions are not supported.
+## Configurable Flow and LWC actions are not supported.
 
-2) Inline Edit has the [same limitations](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Limitations) as `soqlDatatable`.
+There is no roadmap item to enable this.
 
-3) For column sorting, multi-sort and column filtering actions are not supported.
+## Inline Edit has some limitations:
+
+They are the [same limitations](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Limitations) as `soqlDatatable`
+
+## For column sorting, multi-sort and column filtering actions are not supported.
