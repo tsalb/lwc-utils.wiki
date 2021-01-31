@@ -16,7 +16,7 @@ Additionally, I have not evaluated the UX of overlapping Modal / Dialogs (which 
 
 Please see `soqlDatatable` [configuration](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configuration).
 
-## Inline Edit has a few limitations:
+## Inline Edit has a few limitations.
 
   - Keyboard navigation is not supported yet.
   - Geolocation fields must be queried with the `__Longitude__s` and `__Latitude__s` (capital L).
@@ -24,8 +24,12 @@ Please see `soqlDatatable` [configuration](https://github.com/tsalb/lwc-utils/wi
   - RecordType restricted picklist values are supported with a limitation:
       > When using mass edit on a Picklist field for a Standard Object enabled with Record Types, it's possible to mass apply a value which does not belong on that table. This seems to be because Standard Object picklist fields do not have the `Restrict picklist to the values defined in the value set` option.
 
-## Aggregate SOQL has a few limitations:
+## Aggregate SOQL has a few limitations.
 
   - Using max/min with any Date or DateTime field does not currently display properly.
+
+## Links to lookup fields on parent record names don't work.
+
+An [issue](https://github.com/tsalb/lwc-utils/issues/26) has been logged but no ETA for fix.
 
 ## For column sorting, multi-sort and column filtering actions are not supported.
