@@ -36,4 +36,4 @@ sfdx force:source:deploy -p utils-recipes
 
 And use your preferred tool to move these to production.
 
-Please refer to `utils-core/main/default` for all metadata required to move these components to PROD.
+Please refer to `utils-core/main/default` for all metadata required to move these components to a Production org.
