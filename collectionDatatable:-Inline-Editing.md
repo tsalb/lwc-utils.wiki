@@ -1,4 +1,4 @@
-> **IMPORTANT**: All edits on `save` will **not** be saved to database. All error handling on edited rows must be handled by your flow manually.
+> **Note**: All edits on `save` will **not** be saved to database. All error handling on edited rows must be handled by your flow manually.
 
 Define which fields can be editable in a comma separated list in the `Editable Fields` design attribute. 
 

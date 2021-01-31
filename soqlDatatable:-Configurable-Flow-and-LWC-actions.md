@@ -1,4 +1,4 @@
->**Important Note**: There is additional config needed to make Configurable actions work. Please see the [configuration](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configuration) section for this LWC.
+> **Note**: There is additional config needed to make Configurable actions work. Please see the [configuration](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configuration) section for this LWC.
 
 Each `soqlDatatable` can be have one defined **Action Configuration** (`Datatable_Config__mdt`) to define both Table level (supporting multi / single select) and Row Level actions. This can be the same `Datatable_Config__mdt` as used in the **Lookup Configuration** section.
 
