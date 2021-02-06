@@ -8,9 +8,9 @@ Currently, this component supports only rows that exist in your org. You can thi
 
 ![csv-datatable](images/csv-datatable.gif?raw=true)
 
-Fuzzy search powered by `fuse.js` is implemented when matching headers to your data model. You do not need to have the column headers in any specific order.
+Fuzzy search column header matching to schema is powered by [fuse.js](https://fusejs.io/). You do not need to have the column headers in any specific order.
 
-This component performs fuzzy search on your csv headers and constructs a SOQL to grab the data rows from database. It doesn't use any of the csv values unless they are for **updating** what is already in the database. In short, this is the psuedo:
+This component uses the csv headers (after matching to your schema) to create a SOQL String to grab data rows from the org. It doesn't use any of the csv values unless they are for **updating** what is already in the database. In short, this is the psuedo:
 
 ```sql
 SELECT --fuzzy searched field api names from column headers if exact matches aren't given
