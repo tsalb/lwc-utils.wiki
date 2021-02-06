@@ -15,7 +15,7 @@ This component uses the csv headers (after matching to your schema) to create a 
 ```sql
 SELECT -- field api names matched or fuzzy searched from column headers
 FROM -- the SObject api name based on the first id given in the id column
-WHERE Id IN --(ids listed in the csv)
+WHERE Id IN -- (ids listed in the csv)
 ```
 
 A few things are required to make this work:
