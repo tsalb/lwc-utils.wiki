@@ -28,3 +28,4 @@
     - [Column Sorting](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Column-Sorting)
     - [Custom Column Labels](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Custom-Column-Labels)
     - [Limitations](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Limitations)
+  - [csvDatatable](https://github.com/tsalb/lwc-utils/wiki/csvDatatable)
