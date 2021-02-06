@@ -12,9 +12,11 @@ Fuzzy search powered by `fuse.js` is implemented when matching headers to your d
 
 This component performs fuzzy search on your csv headers and constructs a SOQL to grab the data rows from database. It doesn't use any of the csv values unless they are for **updating** what is already in the database. In short, this is the psuedo:
 
-> SELECT [fuzzy searched field api names from column headers if exact matches aren't given]
-> FROM [grabs the SObject api name based on the first record id given, in the record id column]
-> WHERE Id IN (Salesforce Ids listed in the csv)
+```sql
+SELECT --fuzzy searched field api names from column headers if exact matches aren't given
+FROM -- grabs the SObject api name based on the first record id given, in the record id column
+WHERE Id IN --(Salesforce Ids listed in the csv)
+```
 
 A few things are required to make this work:
 
@@ -25,7 +27,7 @@ A few things are required to make this work:
 3) You do not need any cell values **except** for the fields you want to change **and** the record `Id`.
     - It is recommended to omit (leave blank) any value you are not planning on in-line editing, the component will grab values from the database anyways.
 
-### Consideration
+### Considerations
 
 - Lookup field edits **have not been tested**.
 - Inline edit uses LDS, so make sure the user who is doing this has the correct FLS / CRUD.
