@@ -6,6 +6,8 @@ Provide a csv file with record `Ids` to load them into an inline editable list v
 
 Currently, this component supports only rows that exist in your org. You can think of this like an interactive dataloader, with a very low row limit.
 
+![csv-datatable](images/csv-datatable.gif?raw=true)
+
 Fuzzy search powered by `fuse.js` is implemented when matching headers to your data model. You do not need to have the column headers in any specific order.
 
 This component performs fuzzy search on your csv headers and constructs a SOQL to grab the data rows from database. It doesn't use any of the csv values unless they are for **updating** what is already in the database. In short, this is the psuedo:
