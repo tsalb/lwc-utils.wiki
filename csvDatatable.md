@@ -13,9 +13,9 @@ Fuzzy search column header matching to schema is powered by [fuse.js](https://fu
 This component uses the csv headers (after matching to your schema) to create a SOQL String to grab data rows from the org. It doesn't use any of the csv values unless they are for **updating** what is already in the database. In short, this is the psuedo:
 
 ```sql
-SELECT --fuzzy searched field api names from column headers if exact matches aren't given
-FROM -- grabs the SObject api name based on the first record id given, in the record id column
-WHERE Id IN --(Salesforce Ids listed in the csv)
+SELECT -- field api names matched or fuzzy searched from column headers
+FROM -- the SObject api name based on the first id given in the id column
+WHERE Id IN --(ids listed in the csv)
 ```
 
 A few things are required to make this work:
