@@ -98,3 +98,6 @@ It is recommended you debounce this with a couple hundred ms to listen to when t
 
 This event does not provide any parameters.
 
+#### Slots
+
+Use the `composedActions` slot to add additional actions to the **left** of the dynamically generated ones by `Datatable_Config__mdt`.
