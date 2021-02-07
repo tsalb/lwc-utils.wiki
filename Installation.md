@@ -2,7 +2,7 @@
 
 ### Core:
 
-> **Note**: Currently, `master` branch is at `1.4.1` but I haven't published the unlocked packages yet since my DevHub is still on Winter 21.
+> **Note**: `master` has been [pre-released](https://github.com/tsalb/lwc-utils/releases/tag/1.5.0) to `1.5.0`, I have not yet updated the unlocked packages (that is coming soon).
 
 Version [1.4.0](https://github.com/tsalb/lwc-utils/releases/tag/1.4.0) (`04t1Q000001QhyDQAS`)
 
