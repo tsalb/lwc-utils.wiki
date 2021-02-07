@@ -92,7 +92,7 @@ The event fired when **any cell** is inline edited in `datatableEditableCell`, p
 
 `editablecellrendered`
 
-The event fired when **any cell** on any cell using `datatableEditableCell` during `renderedCallback` (once, per cell).
+The event fired when **any custom data type cell** finishes rendering (once, per cell).
 
 It is recommended you debounce this with a couple hundred ms to listen to when the cells are fully done rendering.
 
