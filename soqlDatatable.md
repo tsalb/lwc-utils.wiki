@@ -84,7 +84,7 @@ The event fired when single/multi checkboxes are enabled and row has been select
 
 `cellchange`
 
-The event fired when **any cell** is inline edited in `datatableEditableCell`, providing the following parameter(s):
+The event fired when **any custom data type cell** has its draft value changed, providing the following parameter(s):
 
 | parameter   | type  | description                                        |
 |-------------|-------|----------------------------------------------------|
