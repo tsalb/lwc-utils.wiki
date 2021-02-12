@@ -11,6 +11,7 @@
   - [FlowWrapper](https://github.com/tsalb/lwc-utils/wiki/FlowWrapper)
   - [dialogAutoCloser](https://github.com/tsalb/lwc-utils/wiki/dialogAutoCloser)
   - [soqlDatatable](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable)
+    - [Security](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Security)
     - [Configuration](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configuration)
     - [Configurable Flow and LWC actions](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configurable-Flow-and-LWC-actions)
     - [Inline Editing](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Inline-Editing)
