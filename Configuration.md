@@ -2,6 +2,13 @@
 
 See `soqlDatatable` [configuration](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Configuration).
 
+## Granting access to SOQL Datatable features
+
+Assign your users the following Apex Classes:
+
+- `DataTableService` (Required)
+- `LookupAuraService` (Optional, for searching lookups during inline edit)
+
 ## Opening Modals / Dialogs using DialogService
 
 Place `MessageServiceHandler` somewhere on each App / Record Page you want to open a Modal / Dialog. This also applies for any custom flow / lwc actions created by `soqlDatatable`.
