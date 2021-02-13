@@ -1,6 +1,6 @@
 The components included in this repo are designed to solve a few high level problems with LWC in general.
 
-# Complex component communication have no widely adopted design patterns
+# Complex component communication can be difficult to design with consistency
 
 Natively, there are only a few officially documented ways for component communication: 
 
