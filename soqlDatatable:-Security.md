@@ -12,15 +12,12 @@ It uses the following security mechanisms:
 -   Declared as `inherited sharing`.
     -   For `@AuraEnabled` methods, this is effectively `with sharing`.
     -   Allows this class to be called by yours to do `without sharing`.
--   Single quotes are supported as a feature, however:
-    -   All queried fields to be given a column definition are checked with
-        `field.isAccessble()` for **READ** access.
-    -   All queried fields to be returned to the UI as JSON are checked with
-        `Security.stripInaccessible(AccessType.READABLE, queriedRecords)` for
-        **READ** access.
--   Since the `queryString` property is exposed as an `@api` this library
-    assumes the user knows what they are doing if they place this on the
-    Lightning App Builder, Screen Flow, or as a child in your own LWCs.
+-   All queried fields for `tableColumns` are checked with `field.isAccessble()`.
+-   All queried fields for `tableData` are checked with `Security.stripInaccessible(AccessType.READABLE, queriedRecords)`.
+-   Inline-editable fields for are updated using the `updateRecord` wire adapter which respects FLS.
+
+
+This component assumes the user knows what they are doing with `queryString`, including using single quotes.
 
 ## LookupAuraService
 
