@@ -31,7 +31,7 @@ IMO, it is one of the most powerful but least ergonomic components that a dev ha
 
 [Modals](https://www.lightningdesignsystem.com/components/modals/#site-main-content) are not a new concept, but for SFDC it is surprisingly difficult to create one. While it's technically feasible to copy-paste the Component Blueprint (linked above) to create your own reusable `c-modal` LWC, you still need to `slot` in content and include the `c-modal` in the `template` of your parent component.
 
-What happens is then a few problems:
+That design pattern has a few problems:
 - With one component requiring multiple `modals`, you bloat your `template` with either:
     - multiple `slots`, one for each variation of the modal body/header/footer etc.
     - multiple `c-modal`, same problem as above.
