@@ -1,6 +1,6 @@
 `soqlDatatable` uses an `@api queryString` to process its data.
 
-Because this data point is coming in from a dev (or admin, for Record Pages / Screen Flows) as a SOQL string, there are some some built in security considerations:
+Because this data point is coming in from a dev (or admin, for Record Pages / Screen Flows) as a SOQL string, there are built in security considerations:
 
 ## DataTableService
 
