@@ -1,5 +1,6 @@
 - [Home](https://github.com/tsalb/lwc-utils/wiki/)
 - [Getting Started](https://github.com/tsalb/lwc-utils/wiki/Getting-Started)
+  - [Motivation](https://github.com/tsalb/lwc-utils/wiki/Motivation)
   - [Installation](https://github.com/tsalb/lwc-utils/wiki/Installation)
   - [Configuration](https://github.com/tsalb/lwc-utils/wiki/Configuration)
   - [FAQ](https://github.com/tsalb/lwc-utils/wiki/FAQ)
