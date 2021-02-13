@@ -1,6 +1,6 @@
-The components included in this repo are designed to solve a few high level problems with LWC in general. They are as follows:
+The components included in this repo are designed to solve a few high level problems with LWC in general.
 
-# Event messaging for complex apps can be difficult
+# Complex component communication have no widely adopted design patterns
 
 Natively, there are only a few officially documented ways for component communication: 
 
@@ -17,7 +17,7 @@ Since there is currently no first-party supported state management lib (Redux, R
 
 [messageService](https://github.com/tsalb/lwc-utils/wiki/messageService).
 
-# Datatables are useful, but high effort to use
+# Datatables are useful but high effort to use
 
 The `lightning-datatable` [docs](https://developer.salesforce.com/docs/component-library/bundle/lightning-datatable/documentation) include very verbose boilerplate to create tables. There are quite a few moving pieces for `lightning-datatable` to work since it is a feature-rich, flexible component designed to bring various types of interactivity for multi-records, single-record, or individual fields.
 
