@@ -15,7 +15,7 @@ Since there is currently no first-party supported state management lib (Redux, R
 
 ### My solution to reduce this friction?
 
-[messageService](https://github.com/tsalb/lwc-utils/wiki/messageService).
+[messageService](https://github.com/tsalb/lwc-utils/wiki/messageService), which itself isn't a state management lib, but provides a consistent design pattern for just component comms until a first-party alternative is developed.
 
 # Datatables are useful but high effort to use
 
