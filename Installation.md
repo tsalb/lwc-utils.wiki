@@ -2,11 +2,11 @@
 
 ### Core:
 
-Version [1.5.1](https://github.com/tsalb/lwc-utils/releases/tag/1.5.1) (`04t1Q000001Qi2KQAS`)
+Version [1.5.2](https://github.com/tsalb/lwc-utils/releases/tag/1.5.2) (`04t1Q000001Qi2UQAS`)
 
-- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001Qi2KQAS)
+- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001Qi2UQAS)
 
-- [Prod Install URL](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001Qi2KQAS)
+- [Prod Install URL](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001Qi2UQAS)
 
 ### Recipes:
 
