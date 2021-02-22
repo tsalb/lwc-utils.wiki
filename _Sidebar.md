@@ -27,7 +27,7 @@
     - [Manipulate a Record Collection](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Manipulate-a-Record-Collection)
     - [Show SOQL Datatable selection in Collection Datatable](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Show-SOQL-Datatable-selection-in-Collection-Datatable)
     - [Inline Editing](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Inline-Editing)
-    - [Column Sorting](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Column-Sorting)
+    - [Column Sorting / Search](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Column-Sorting-and-Search)
     - [Custom Column Labels](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Custom-Column-Labels)
     - [Limitations](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable:-Limitations)
   - [csvDatatable](https://github.com/tsalb/lwc-utils/wiki/csvDatatable)
