@@ -16,4 +16,8 @@ I have not tested against every data type possible (fuse.js may fail), so please
 
 #### Search Considerations
 
-1) Because it's possible to return only a few rows for interactivity - you may want to enable the `Allow Overflow (EXPERIMENTAL)` flag so that row actions / inline-edit can overflow below each table.
+- If you plan on using global search **with** inline edit for picklist/lookup, please enable the `Allow Overflow (EXPERIMENTAL)`.
+    - Because search results can return only a few rows, the dropdown for both picklist/lookup will get cut off.
+    - The downside of this experimental feature (to allow dropdown overflow) is it removes the ability for vertical/horizontal scrolling.
+- When inline edit saves, global search is undone (search parameters cleared).
+    - Post MVP for global search, I may take a look at "holding" the search value and applying it to the table during a refresh from server.
