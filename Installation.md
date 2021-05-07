@@ -2,17 +2,17 @@
 
 ### Core:
 
-Version [1.5.4](https://github.com/tsalb/lwc-utils/releases/tag/1.5.4) (`04t1Q000001Qi2eQAC`)
+Version [1.6.0](https://github.com/tsalb/lwc-utils/releases/tag/1.5.4) (`04t1Q000001MRpeQAG`)
 
-- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001Qi2eQAC)
+- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRpeQAG)
 
-- [Prod Install URL](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001Qi2eQAC)
+- [Prod Install URL](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRpeQAG)
 
 ### Recipes:
 
 If you're working with this library for the first time, I **strongly recommend** you install this in a sandbox **after** you install `core`. To protect you, this unlocked package is marked as `beta` so that it cannot be installed in production.
 
-- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001Qi2PQAS) (`04t1Q000001Qi2jQAC`)
+- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRpjQAG) (`04t1Q000001MRpjQAG`)
 
 ## With Source Code to your Sandbox
 
