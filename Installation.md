@@ -2,6 +2,10 @@
 
 ### Core:
 
+> **IMPORTANT NOTE PRE-EMPTING SUMMER 21** 
+>
+> If you are experiencing any issues with either summer 21 or any error mentioned in issue [#95](https://github.com/tsalb/lwc-utils/issues/95), please follow the thread there for a workaround or unlisted hotfix patch (`1.6.1`).
+
 Version [1.6.0](https://github.com/tsalb/lwc-utils/releases/tag/1.5.4) (`04t1Q000001MRpeQAG`)
 
 - [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRpeQAG)
