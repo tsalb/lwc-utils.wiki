@@ -23,7 +23,9 @@ Configure `Event Publisher` Local Flow Action with the following:
 
 Configure `Event Publisher` Local Flow Action with the following:
 
-- **Unique Boundary**: keep this blank.
+- **Unique Boundary**: 
+    - If [tab focused dialog](https://help.salesforce.com/articleView?id=release-notes.rn_console_dialogs.htm&release=230&type=5) is enabled, use `uniqueBoundary` to only close dialogs by that tab. 
+    - Optionally, keep this blank to close dialogs across tabs.
 - **Event Key**: `closedialog` (case sensitive).
 - **Event Value**: keep this blank.
 
