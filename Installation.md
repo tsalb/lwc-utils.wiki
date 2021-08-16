@@ -56,9 +56,14 @@ sfdx force:package:install --package 04t1Q000001MRtvQAG -u prod -w 30
 
 ### Install Recipes:
 
-For first timers, I **strongly recommend** you install this in a fresh scratch org **after** you install `core`. 
 
-> **Note**: Recipes is marked as `beta` so that it cannot be installed in production. The below example would install into a [scratch org](https://github.com/trailheadapps/lwc-recipes#installing-the-app-using-a-scratch-org) named `lwcutils`.
+
+> **Note**: 
+> For first timers, I **strongly recommend** you install this in a fresh [scratch org](https://github.com/trailheadapps/lwc-recipes#installing-the-app-using-a-scratch-org) **after** you install `core`.
+> 
+> Recipes are marked as `beta` so that it cannot be installed in production.
+> 
+> These are developed, tested, and meant to be used in a scratch org only. The below example would install into a scratch org named `lwcutils`.
 
 Using 2GP:
 
