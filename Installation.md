@@ -11,7 +11,7 @@ Note that `Recipes` will always depend on `Core` being installed first.
 
 ### Install via Source
 
-This repo is in sfdx format, so the cloning down and using `force:source:push` is straightforward:
+This repo is in sfdx format, so the cloning down and using `force:source:push` (to a scratch) or `force:source:deploy` to a target org is straightforward:
 
 Cloning:
 
@@ -31,8 +31,6 @@ Optionally, deploy recipes:
 ```
 sfdx force:source:deploy -p utils-recipes
 ```
-
-And use your preferred method to move these to the desired org, some examples listed below:
 
 ### Install via URL
 
