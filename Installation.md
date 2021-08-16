@@ -1,39 +1,42 @@
-## With Unlocked Packages
+## Release Package Ids
 
-### Core:
+Please review the [Releases](https://github.com/tsalb/lwc-utils/releases) page for updates about each release.
 
-> **IMPORTANT NOTE:** Always review the [Releases](https://github.com/tsalb/lwc-utils/releases) page for any detailed information.
+Name                      | Package Id           | Version
+------------------------- | -------------------- | -------
+LWC Utils - Core          | `04t1Q000001MRtvQAG` | `1.8.0`
+LWC Utils - Recipes       | `04t1Q000001MRu0QAG` | `1.8.0`
 
-Version [1.8.0](https://github.com/tsalb/lwc-utils/releases/tag/1.8.0) (`04t1Q000001MRtvQAG`)
+Note that `Recipes` will always depend on `Core` being installed first.
 
-- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRtvQAG)
+### Install via URL
 
-- [Prod Install URL](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRtvQAG)
+Use the following partial url to target which org you want to install these in:
 
-### Recipes:
-
-If you're working with this library for the first time, I **strongly recommend** you install this in a sandbox **after** you install `core`. To protect you, this unlocked package is marked as `beta` so that it cannot be installed in production.
-
-- [Sandbox Install URL](https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRu0QAG) (`04t1Q000001MRu0QAG`)
-
-## With Source Code to your Sandbox
-
-Clone it down and navigate to it
 ```
-git clone https://github.com/tsalb/lwc-utils
-cd lwc-utils
+/packaging/installPackage.apexp?p0=insert_the_package_id_from_above_here
 ```
 
-Deploy `core`
+Sample prod URL:
+
 ```
-sfdx force:source:deploy -p utils-core
+https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRtvQAG
 ```
 
-Optionally, deploy `recipes`
+### Install via Unlocked 2nd Gen Package
+
+Sample prod cli cmd:
+
 ```
-sfdx force:source:deploy -p utils-recipes
+sfdx force:package:install --package 04t1Q000001MRtvQAG -u prod -w 30
 ```
 
-And use your preferred tool to move these to production.
+### Install Recipes:
 
-Please refer to `utils-core/main/default` for all metadata required to move these components to a Production org.
+For first timers, I **strongly recommend** you install this in a fresh scratch org **after** you install `core`. 
+
+> **Note**: Recipes is marked as `beta` so that it cannot be installed in production. The below example would install into a [scratch org](https://github.com/trailheadapps/lwc-recipes#installing-the-app-using-a-scratch-org) named `lwcutils`.
+
+```
+sfdx force:package:install --package 04t1Q000001MRu0QAG -u lwcutils -w 30
+```
