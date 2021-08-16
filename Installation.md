@@ -9,6 +9,31 @@ LWC Utils - Recipes       | `04t1Q000001MRu0QAG` | `1.8.0`
 
 Note that `Recipes` will always depend on `Core` being installed first.
 
+### Install via Source
+
+This repo is in sfdx format, so the cloning down and using `force:source:push` is straightforward:
+
+Cloning:
+
+```
+git clone https://github.com/tsalb/lwc-utils
+cd lwc-utils
+```
+
+Deploying:
+
+```
+sfdx force:source:deploy -p utils-core
+```
+
+Optionally, deploy recipes:
+
+```
+sfdx force:source:deploy -p utils-recipes
+```
+
+And use your preferred method to move these to the desired org, some examples listed below:
+
 ### Install via URL
 
 Use the following partial url to target which org you want to install these in:
@@ -17,7 +42,7 @@ Use the following partial url to target which org you want to install these in:
 /packaging/installPackage.apexp?p0=insert_the_package_id_from_above_here
 ```
 
-Sample prod URL:
+Sample URL:
 
 ```
 https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRtvQAG
@@ -25,7 +50,7 @@ https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRtvQA
 
 ### Install via Unlocked 2nd Gen Package
 
-Sample prod cli cmd:
+Sample cli cmd:
 
 ```
 sfdx force:package:install --package 04t1Q000001MRtvQAG -u prod -w 30
