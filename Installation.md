@@ -60,6 +60,14 @@ For first timers, I **strongly recommend** you install this in a fresh scratch o
 
 > **Note**: Recipes is marked as `beta` so that it cannot be installed in production. The below example would install into a [scratch org](https://github.com/trailheadapps/lwc-recipes#installing-the-app-using-a-scratch-org) named `lwcutils`.
 
+Using 2GP:
+
 ```
 sfdx force:package:install --package 04t1Q000001MRu0QAG -u lwcutils -w 30
+```
+
+Using a URL:
+
+```
+https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRu0QAG
 ```
