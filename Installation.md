@@ -69,5 +69,5 @@ sfdx force:package:install --package 04t1Q000001MRu0QAG -u lwcutils -w 30
 Using a URL:
 
 ```
-https://test.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRu0QAG
+https://my-cool-scratch-org-domain-name.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRu0QAG
 ```
