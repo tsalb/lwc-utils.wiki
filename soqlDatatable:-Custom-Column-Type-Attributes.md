@@ -1,3 +1,5 @@
+> **Important Note**: I haven't decided how to handle the failure mode(s) yet, so if your column config property is incorrect - the table won't load. In the interim, please inspect browser console for any errors.
+
 Using the `Column Configuration` app builder property, you can point to a
 `Datatable_Config__mdt` DeveloperName that has a defined
 `Datatable_Column_Config__mdt` child / children.
