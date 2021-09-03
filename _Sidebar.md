@@ -21,6 +21,7 @@
     - [Support for Aggregate Queries](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Support-for-Aggregate-Queries)
     - [Column Sorting / Search](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Column-Sorting-and-Search)
     - [Custom Column Labels](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Custom-Column-Labels)
+    - [Custom Column Type Attributes](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Custom-Column-Type-Attributes)
     - [Dynamic Creation](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Dynamic-Creation)
     - [Limitations](https://github.com/tsalb/lwc-utils/wiki/soqlDatatable:-Limitations)
   - [collectionDatatable](https://github.com/tsalb/lwc-utils/wiki/collectionDatatable)
