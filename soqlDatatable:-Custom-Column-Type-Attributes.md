@@ -48,7 +48,7 @@ more decimals) for 4 decimal place inline-edit:
         "minimumFractionDigits": 4,
         "step": 0.0001
        },
-       "initialWidth": 100
+      "initialWidth": 100
     }
     ```
 
