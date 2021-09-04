@@ -47,7 +47,7 @@ more decimals) for 4 decimal place inline-edit:
         "currencyCode": { "fieldName": "CurrencyIsoCode" },
         "minimumFractionDigits": 4,
         "step": 0.0001
-       },
+      },
       "initialWidth": 100
     }
     ```
