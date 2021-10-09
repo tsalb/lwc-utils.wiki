@@ -4,8 +4,8 @@ Please review the [Releases](https://github.com/tsalb/lwc-utils/releases) page f
 
 Name                      | Package Id           | Version
 ------------------------- | -------------------- | -------
-LWC Utils - Core          | `04t1Q000001MRtvQAG` | `1.8.0`
-LWC Utils - Recipes       | `04t1Q000001MRu0QAG` | `1.8.0`
+LWC Utils - Core          | `04t1Q000001ACZsQAO` | `1.9.0`
+LWC Utils - Recipes       | `04t1Q000001ACZxQAO` | `1.9.0`
 
 Note that `Recipes` will always depend on `Core` being installed first.
 
@@ -43,7 +43,7 @@ Use the following partial url to target which org you want to install these in:
 Sample URL:
 
 ```
-https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRtvQAG
+https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001ACZsQAO
 ```
 
 ### Install via Unlocked 2nd Gen Package
@@ -51,7 +51,7 @@ https://login.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRtvQA
 Sample cli cmd:
 
 ```
-sfdx force:package:install --package 04t1Q000001MRtvQAG -u prod -w 30
+sfdx force:package:install --package 04t1Q000001ACZsQAO -u prod -w 30
 ```
 
 ### Install Recipes:
@@ -68,11 +68,11 @@ sfdx force:package:install --package 04t1Q000001MRtvQAG -u prod -w 30
 Using 2GP:
 
 ```
-sfdx force:package:install --package 04t1Q000001MRu0QAG -u lwcutils -w 30
+sfdx force:package:install --package 04t1Q000001ACZxQAO -u lwcutils -w 30
 ```
 
 Using a URL:
 
 ```
-https://my-cool-scratch-org-domain-name.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001MRu0QAG
+https://my-cool-scratch-org-domain-name.salesforce.com/packaging/installPackage.apexp?p0=04t1Q000001ACZxQAO
 ```
